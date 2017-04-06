@@ -25,7 +25,7 @@
 
 **Requested Support**
 
-    Getting the class list from the Macalester site could prove tricky, especially if we want to get the class descriptions as well since they’re stored on a different page from the course numbers and course titles. We would like help on how to approach that problem or getting us access to the Macalester database.   
-    We’ve never implemented websockets with Django and would like help figuring out how to do that. 
+Getting the class list from the Macalester site could prove tricky, especially if we want to get the class descriptions as well since they’re stored on a different page from the course numbers and course titles. We would like help on how to approach that problem or getting us access to the Macalester database.   
+We’ve never implemented websockets with Django and would like help figuring out how to do that. 
 If we make it far enough to our Facebook stretch goal, we were wondering how we would go about tackling that problem. Specifically, how we would integrate with Facebook and then how we would look through all of that data and get something from it.
 
